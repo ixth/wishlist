@@ -1,0 +1,414 @@
+{
+  "wishes": [
+    {
+      "id": 1,
+      "title": "«Как читать книги» Мортимер\u00a0Адлер",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.mann-ivanov-ferber.ru/catalog/product/kak-citat-knigi-vecnye-istorii-non-fiction/",
+      "image_url": "api/images/1.png",
+      "price": "400₽",
+      "thanks": null,
+      "description": null,
+      "notes": [
+        "Хочу электронную версию, но\u00a0бумажная тоже сойдет."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Ayako",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "books"
+      ],
+      "url": "http://www.ozon.ru/context/detail/id/29837768/",
+      "image_url": "api/images/2.jpeg",
+      "price": "1339₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 3,
+      "title": "The\u00a0Ghost in\u00a0the Shell: Vol.\u00a01",
+      "status": "realized",
+      "priority": 3,
+      "tags": [],
+      "url": "http://www.ozon.ru/context/detail/id/29836602/",
+      "image_url": "api/images/3.jpeg",
+      "price": "1\u2009589₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 4,
+      "title": "Футболка с\u00a0Боуи",
+      "status": "waiting",
+      "priority": 3,
+      "tags": [],
+      "url": "http://store.davidbowie.com/apparel-1.html",
+      "image_url": "api/images/4.jpeg",
+      "price": "$15-$40",
+      "thanks": null,
+      "description": null,
+      "notes": [
+        "Только не\u00a0Aladdin Sane"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Bastl Instruments Kastle Synth v1.5",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "gear"
+      ],
+      "url": "https://mmag.ru/magazin/synthesizers/karmannye-sintezatory/bastl-instruments-kastle-synth-sale.html",
+      "image_url": "api/images/5.jpeg",
+      "price": "5\u2009551₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 6,
+      "title": "“Twentieth Century Harmony” Vincent\u00a0Persichetti",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/Twentieth-Century-Harmony-Creative-Aspects-Practice/dp/0393095398",
+      "image_url": "api/images/6.jpeg",
+      "price": "~$50",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 7,
+      "title": "GitHub stickerpack",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [],
+      "url": "https://github.myshopify.com/collections/all-products/products/octodex-sticker-packs",
+      "image_url": "api/images/7.jpeg",
+      "price": "$5",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 8,
+      "title": "Blindfold для\u00a0сна",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [],
+      "url": "https://aliexpress.com/item//32821661506.html",
+      "image_url": "api/images/8.jpeg",
+      "price": "~200₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 9,
+      "title": "Raspberry\u00a0Pi Zero",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [],
+      "url": "http://onpad.ru/shop/cubie/raspberrypi/raspberrypi/2431.html",
+      "image_url": "api/images/9.jpeg",
+      "price": "~2\u2009000₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 10,
+      "title": "Мэгг, Могг и\u00a0Сова лучше всех",
+      "status": "realized",
+      "priority": 2,
+      "tags": [],
+      "url": "https://www.ozon.ru/context/detail/id/34374060/",
+      "image_url": "api/images/10.jpeg",
+      "price": "600₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 11,
+      "title": "Absolute Transmetropolitan Vol.\u00a01",
+      "status": "realized",
+      "priority": 3,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/Absolute-Transmetropolitan-Vol-Warren-Ellis/dp/1401254306/",
+      "image_url": "api/images/11.jpeg",
+      "price": "$96.44",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 12,
+      "title": "Absolute Transmetropolitan Vol.\u00a02",
+      "status": "realized",
+      "priority": 3,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/Absolute-Transmetropolitan-Vol-Warren-Ellis/dp/1401261159/",
+      "image_url": "api/images/12.jpeg",
+      "price": "$98.70",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 13,
+      "title": "Absolute Transmetropolitan Vol.\u00a03",
+      "status": "realized",
+      "priority": 3,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/Absolute-Transmetropolitan-Vol-Warren-Ellis/dp/1401285457",
+      "image_url": "api/images/13.jpeg",
+      "price": "$125",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 14,
+      "title": "«Контракт с\u00a0Богом и\u00a0другие истории арендного дома» Уилл\u00a0Айснер",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.mann-ivanov-ferber.ru/books/kontrakt-s-bogom/",
+      "image_url": "api/images/14.png",
+      "price": "790₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 15,
+      "title": "The\u00a0Borgias HC",
+      "status": "waiting",
+      "priority": 3,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.darkhorse.com/Books/17-395/The-Borgias-HC",
+      "image_url": "api/images/15.jpeg",
+      "price": "$59.99",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 16,
+      "title": "Anne Frank's Diary: The Graphic Adaptation",
+      "status": "waiting",
+      "priority": 3,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/gp/product/1101871792",
+      "image_url": "api/images/16.png",
+      "price": "$24.69",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 17,
+      "title": "Кофемашина Bialetti Elettrika",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [],
+      "url": "https://market.yandex.ru/product/4520183",
+      "image_url": "api/images/17.jpeg",
+      "price": "4\u2009800₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 18,
+      "title": "«Клик. Полное собрание» Мило\u00a0Манара",
+      "status": "waiting",
+      "priority": 3,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.ozon.ru/context/detail/id/135301035/",
+      "image_url": "api/images/18.jpeg",
+      "price": "1\u2009539.10₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 19,
+      "title": "Korg Monotron DUO",
+      "status": "realized",
+      "priority": 2,
+      "tags": [
+        "gear"
+      ],
+      "url": "https://mmag.ru/magazin/synthesizers/karmannye-sintezatory/korg-monotron-duo-sale.html",
+      "image_url": "api/images/19.jpeg",
+      "price": "3\u2009600₽",
+      "thanks": "Спасибо Мише",
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 20,
+      "title": "Gecho Loopsynth",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "gear"
+      ],
+      "url": "http://gechologic.com/shop/",
+      "image_url": "api/images/20.jpeg",
+      "price": "€159",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 21,
+      "title": "Korg NanoKey2-White",
+      "status": "realized",
+      "priority": 3,
+      "tags": [
+        "gear"
+      ],
+      "url": "https://www.muztorg.ru/product/A030501",
+      "image_url": "api/images/21.jpeg",
+      "price": "3\u2009600₽",
+      "thanks": "Спасибо Лизе. ❤️",
+      "description": null,
+      "notes": [
+        "Хочу именно белую модель"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Korg Volca Sample",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "gear"
+      ],
+      "url": "https://mmag.ru/magazin/synthesizers/karmannye-sintezatory/korg-volca-sample-sale.html",
+      "image_url": "api/images/22.jpeg",
+      "price": "12\u2009700₽",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 23,
+      "title": "The Electric State by\u00a0Simon\u00a0Stålenhag",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/gp/product/1501181416/",
+      "image_url": "api/images/23.jpeg",
+      "price": "$22.48",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 24,
+      "title": "Tales from the Loop by\u00a0Simon\u00a0Stålenhag",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/gp/product/1624650392/",
+      "image_url": "api/images/24.jpeg",
+      "price": "$33.96",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 25,
+      "title": "Epiphone Les Paul Studio LT Ebony",
+      "status": "realized",
+      "priority": 3,
+      "tags": [],
+      "url": "https://www.muztorg.ru/product/A071205",
+      "image_url": "api/images/25.jpeg",
+      "price": "19\u2009900₽",
+      "thanks": "Купил себе бежевенькую Магну. 😻",
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 26,
+      "title": "FATRAT guitar pedal",
+      "status": "waiting",
+      "priority": 1,
+      "tags": [
+        "gear"
+      ],
+      "url": "https://www.ratdistortion.com/product/107/fat-rat",
+      "image_url": "api/images/26.jpeg",
+      "price": "$199.99",
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 27,
+      "title": "QUN mk2 Synthesizer",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "gear"
+      ],
+      "url": "https://shop.nunomo.net/products/qun-mk2-synthesizer",
+      "image_url": "api/images/27.jpeg",
+      "price": null,
+      "thanks": null,
+      "description": null,
+      "notes": []
+    },
+    {
+      "id": 28,
+      "title": "“The Physics of\u00a0Filter Coffee” by\u00a0Jonathan\u00a0Gagné",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.amazon.com/dp/0578246082",
+      "image_url": "api/images/28.jpeg",
+      "price": null,
+      "thanks": null,
+      "description": null,
+      "notes": []
+    }
+  ]
+}
