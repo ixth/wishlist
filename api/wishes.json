@@ -424,6 +424,21 @@
       "thanks": null,
       "description": null,
       "notes": []
+    },
+    {
+      "id": 30,
+      "title": "«Голодная степь: Голод, насилие и\u00a0создание Советского Казахстана» Сара\u00a0Камерон",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.litres.ru/book/sara-kameron/golodnaya-step-golod-nasilie-i-sozdanie-sovetskogo-kazahstana-57101313/",
+      "image_url": "api/images/30.jpeg",
+      "price": null,
+      "thanks": null,
+      "description": null,
+      "notes": []
     }
   ]
 }
