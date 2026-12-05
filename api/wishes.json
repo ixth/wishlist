@@ -409,6 +409,21 @@
       "thanks": null,
       "description": null,
       "notes": []
+    },
+    {
+      "id": 29,
+      "title": "«Фотография и\u00a0внелогическая форма» Екатерина\u00a0Васильева",
+      "status": "waiting",
+      "priority": 2,
+      "tags": [
+        "books"
+      ],
+      "url": "https://www.litres.ru/book/ekaterina-vasileva-18504471/fotografiya-i-vnelogicheskaya-forma-42340893/",
+      "image_url": "api/images/29.jpeg",
+      "price": null,
+      "thanks": null,
+      "description": null,
+      "notes": []
     }
   ]
 }
